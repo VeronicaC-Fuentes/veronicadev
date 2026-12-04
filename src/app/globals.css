@@ -610,3 +610,24 @@ em.accent{font-style:normal;color:var(--purple)}
   .card.wide{grid-column:1 / -1}
   .card.wide .card-body ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
 }
+
+/* ===== Formulario de contacto ===== */
+.cform{display:flex;flex-direction:column;gap:18px;max-width:560px}
+.cform-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cform label{display:flex;flex-direction:column;gap:8px}
+.cform label span{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--on-dark-2)}
+.cform input,.cform textarea{background:transparent;border:0;border-bottom:1px solid #4a4a4a;color:var(--on-dark);font:400 16px var(--sans);padding:10px 0;border-radius:0;outline:none;transition:border-color .25s;resize:vertical}
+.cform input:focus,.cform textarea:focus{border-color:var(--on-dark)}
+.cform textarea::placeholder{color:#6f6f6f}
+.cform .btn{align-self:flex-start;margin-top:6px}
+.cform .btn:disabled{opacity:.6;cursor:wait}
+.cform-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cform-err{margin:0;color:#ffb4a8;font-size:14px}
+.cform-ok{display:flex;flex-direction:column;gap:12px;align-items:flex-start;border:1px solid #4a4a4a;padding:28px;max-width:560px}
+.cform-ok b{font-size:20px}
+.cform-ok p{margin:0;color:var(--on-dark-2)}
+.cform-alt{margin:0;color:var(--on-dark-2);font-size:15px}
+.cform-alt a{color:var(--on-dark);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:700px){.cform-row{grid-template-columns:1fr}.cform .btn{width:100%;justify-content:center}}
+button,input,textarea{font-family:inherit}
+.cform .btn{border:0;cursor:pointer;font-family:var(--sans)}

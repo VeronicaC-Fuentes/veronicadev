@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLang } from "../LanguageProvider";
 import SiteNav from "./SiteNav";
+import ContactForm from "./ContactForm";
 import { Arrow, Label, ProjectCard, WhatsAppFloat, PhotoImg, callUrl, useReveal } from "./ui";
 import { CLIENTS, PROJECTS, PHONE_DISPLAY, PHONE_RAW, WHATSAPP_URL, SOCIALS, EMAIL } from "../../content";
 
@@ -344,14 +345,11 @@ function Contact({ c, n, hasReviews }) {
             <Label n={n}>{k.label}</Label>
             <h2>{k.title}</h2>
             <p className="lead">{k.lead}</p>
-            <div className="hero-actions">
-              <a href={callUrl(c.callText)} target="_blank" rel="noopener noreferrer" className="btn btn-light">
-                {k.call} <Arrow />
-              </a>
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-line">
-                WhatsApp
-              </a>
-            </div>
+            <ContactForm f={k.form} />
+            <p className="cform-alt">
+              {k.orWhatsapp}{" "}
+              <a href={callUrl(c.callText)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </p>
             <div className="contact">
               <span>{k.phone}</span>
               <div className="ph-row">
