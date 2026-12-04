@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { EMAIL } from "../../content";
 import { Arrow } from "./ui";
+import { track } from "./Analytics";
 
 // Envía el mensaje al correo con FormSubmit (como el formulario de la web anterior).
 export default function ContactForm({ f }) {
@@ -32,6 +33,7 @@ export default function ContactForm({ f }) {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || json.success === "false" || json.success === false) throw new Error("send");
       setData({ name: "", email: "", company: "", message: "" });
+      track("generate_lead", { method: "form" });
       setStatus("ok");
     } catch {
       setStatus("error");

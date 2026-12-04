@@ -631,3 +631,9 @@ em.accent{font-style:normal;color:var(--purple)}
 @media (max-width:700px){.cform-row{grid-template-columns:1fr}.cform .btn{width:100%;justify-content:center}}
 button,input,textarea{font-family:inherit}
 .cform .btn{border:0;cursor:pointer;font-family:var(--sans)}
+/* aviso de cookies */
+.cookie{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;max-width:420px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:18px 20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.cookie p{margin:0;font-size:14px;line-height:1.5}
+.cookie div{display:flex;gap:10px;justify-content:flex-end}
+.cookie .btn{padding:11px 16px;font-size:12px;cursor:pointer}
+@media (max-width:700px){.cookie{right:16px;max-width:none}}

@@ -5,6 +5,10 @@ export const PHONE_DISPLAY = "+34 674 002 395";
 export const PHONE_RAW = "34674002395";
 export const EMAIL = "hola@veronicadev.com";
 export const WHATSAPP_URL = `https://wa.me/${PHONE_RAW}`;
+// Medición y publicidad. Pega aquí los IDs cuando los tengas; vacíos = no se carga nada.
+// GA_ID: Google Analytics 4 (G-XXXXXXX). ADS_ID: Google Ads (AW-XXXXXXX). ADS_LEAD_LABEL: etiqueta de la conversión "lead" de Google Ads.
+export const ANALYTICS = { GA_ID: "", ADS_ID: "", ADS_LEAD_LABEL: "" };
+
 export const SOCIALS = {
   linkedin: "https://www.linkedin.com/in/desarrollador-ver%C3%B3nicac/",
   instagram: "https://www.instagram.com/veronicadev.web/",
